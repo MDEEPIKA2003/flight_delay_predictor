@@ -1,0 +1,14 @@
+{
+  "model_file": "models/model_v1.joblib",
+  "trained_at": "2025-11-20 05:16:11",
+  "random_seed": 42,
+  "train_size": 16000,
+  "test_size": 4000,
+  "accuracy": 0.9085,
+  "use_smote": false,
+  "classifier": "MLPClassifier",
+  "hidden_layer_sizes": [
+    64,
+    32
+  ]
+}
